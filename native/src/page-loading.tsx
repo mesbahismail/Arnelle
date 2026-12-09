@@ -197,7 +197,7 @@ function SkeletonLayout({ page }: { page: string }) {
 const styles = StyleSheet.create({
   root: { flex: 1, minHeight: 0 },
   overlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     padding: 20,
     overflow: "hidden",
   },

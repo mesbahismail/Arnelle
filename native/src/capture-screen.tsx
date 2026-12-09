@@ -184,7 +184,7 @@ export function CaptureScreen({
         {enabled && permission?.granted && foreground ? (
           <CameraView
             ref={camera}
-            style={StyleSheet.absoluteFillObject}
+            style={StyleSheet.absoluteFill}
             facing={facing}
             flash={flash ? "on" : "off"}
             onCameraReady={() => setReady(true)}
@@ -203,7 +203,7 @@ export function CaptureScreen({
           pointerEvents="none"
           colors={["#0000", "#0000", "#000b", "#080a08f0"]}
           locations={[0, 0.48, 0.85, 1]}
-          style={StyleSheet.absoluteFillObject}
+          style={StyleSheet.absoluteFill}
         />
         {countdown !== null && (
           <View pointerEvents="none" style={c.countdown}>
@@ -399,7 +399,7 @@ const c = StyleSheet.create({
     backgroundColor: "#00000044",
   },
   countdown: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     alignItems: "center",
     justifyContent: "center",
   },

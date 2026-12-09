@@ -47,7 +47,7 @@ function typeStyle(style: StyleProp<TextStyle>): TextStyle {
 export function Text({ style, ...props }: TextProps) {
   return <NativeText {...props} style={[style, typeStyle(style)]} />;
 }
-export const TextInput = React.forwardRef<NativeTextInput, TextInputProps>(
+export const TextInput = React.forwardRef<React.ComponentRef<typeof NativeTextInput>, TextInputProps>(
   function TextInput({ style, ...props }, ref) {
     return (
       <NativeTextInput ref={ref} {...props} style={[style, typeStyle(style)]} />

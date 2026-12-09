@@ -168,7 +168,7 @@ function RNL() {
   const [joinedOnly, setJoinedOnly] = useState(false);
   const [toast, setToast] = useState("");
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const chatScroll = useRef<ScrollView>(null);
+  const chatScroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const [demoAudio] = useState(createDemoMelody);
   const player = useAudioPlayer(demoAudio);
   const insets = useSafeAreaInsets();
@@ -1047,7 +1047,7 @@ function RNL() {
                         pointerEvents="none"
                         colors={["#11111100", "#11111170", "#111111e8"]}
                         locations={[0, 0.45, 1]}
-                        style={[StyleSheet.absoluteFillObject, { top: -56 }]}
+                        style={[StyleSheet.absoluteFill, { top: -56 }]}
                       />
                       <BlurView
                         intensity={45}
@@ -1057,7 +1057,7 @@ function RNL() {
                         <LinearGradient
                           pointerEvents="none"
                           colors={["#ffffff14", "#ffffff04", "#ffffff08"]}
-                          style={StyleSheet.absoluteFillObject}
+                          style={StyleSheet.absoluteFill}
                         />
                         <IconButton
                           name="camera"
@@ -1398,7 +1398,7 @@ function RNL() {
                       >
                         <Image
                           source={{ uri: story.uri }}
-                          style={StyleSheet.absoluteFillObject}
+                          style={StyleSheet.absoluteFill}
                         />
                         <Shade />
                         <View style={st.reelCopy}>
@@ -2197,12 +2197,12 @@ function ReelViewer({
       <StatusBar style="light" />
       <Image
         source={{ uri: photos[reel.image] }}
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
       />
       {!error && (
         <VideoView
           player={player}
-          style={StyleSheet.absoluteFillObject}
+          style={StyleSheet.absoluteFill}
           contentFit="cover"
           nativeControls={!reel.live}
         />
@@ -2211,7 +2211,7 @@ function ReelViewer({
         pointerEvents="none"
         colors={["#000b", "#0000", "#0000", "#000d"]}
         locations={[0, 0.28, 0.58, 1]}
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
       />
 
       <KeyboardAvoidingView

@@ -23,7 +23,7 @@ export function ViewerReplyBar({
   const [draft, setDraft] = useState("");
   const [focused, setFocused] = useState(false);
   const [sent, setSent] = useState(false);
-  const input = useRef<NativeTextInput>(null);
+  const input = useRef<React.ComponentRef<typeof NativeTextInput>>(null);
   useEffect(() => {
     onComposingChange?.(focused || draft.length > 0);
   }, [focused, draft, onComposingChange]);

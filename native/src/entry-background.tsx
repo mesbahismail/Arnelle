@@ -47,17 +47,17 @@ export function EntryBackground({ blurred }: { blurred: boolean }) {
       <Image
         source={background}
         resizeMode="cover"
-        style={[StyleSheet.absoluteFillObject, { opacity: 0.38 }]}
+        style={[StyleSheet.absoluteFill, { opacity: 0.38 }]}
       />
       <BlurView
         testID="entry-background-blur"
         tint="systemUltraThinMaterialDark"
         intensity={intensity}
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
       />
       <LinearGradient
         colors={["#24262220", "#13171855", "#080a09ee"]}
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
       />
     </View>
   );

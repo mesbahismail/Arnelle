@@ -15,7 +15,7 @@ export function PhotoEffects({
 }) {
   if (filter === "Black & White")
     return (
-      <Svg width="100%" height="100%" style={StyleSheet.absoluteFillObject}>
+      <Svg width="100%" height="100%" style={StyleSheet.absoluteFill}>
         <Defs>
           <Filter id="monochrome">
             <FeColorMatrix type="saturate" values="0" />
@@ -35,13 +35,13 @@ export function PhotoEffects({
       <Image
         source={{ uri }}
         resizeMode="cover"
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
       />
       {filter !== "Default" && (
         <View
           pointerEvents="none"
           style={[
-            StyleSheet.absoluteFillObject,
+            StyleSheet.absoluteFill,
             {
               backgroundColor:
                 filter === "Golden" || filter === "Popstar"

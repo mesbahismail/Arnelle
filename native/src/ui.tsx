@@ -255,7 +255,7 @@ export function Photo({
   return (
     <Image
       source={{ uri: photos[image] }}
-      style={[StyleSheet.absoluteFillObject, style as never]}
+      style={[StyleSheet.absoluteFill, style as never]}
       resizeMode="cover"
     />
   );
@@ -264,7 +264,7 @@ export function Shade() {
   return (
     <LinearGradient
       colors={["transparent", "#000000b8"]}
-      style={StyleSheet.absoluteFillObject}
+      style={StyleSheet.absoluteFill}
     />
   );
 }

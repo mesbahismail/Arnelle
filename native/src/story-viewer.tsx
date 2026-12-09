@@ -64,11 +64,11 @@ export function StoryViewer({
       <Image
         source={{ uri: photos[stories[index]] }}
         resizeMode="cover"
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
       />
       <LinearGradient
         colors={["#000b", "#0000", "#0008"]}
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
       />
       <KeyboardAvoidingView
         style={{ flex: 1 }}
